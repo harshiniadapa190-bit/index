@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>InAmigos Foundation — Together We Rise</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --green-deep:#1a4731;
+  --green-mid:#2d7a4f;
+  --green-bright:#3eb575;
+  --green-light:#d4f0e1;
+  --gold:#e8a83e;
+  --gold-light:#fdf3dc;
+  --white:#fdfcf8;
+  --charcoal:#1c1c1c;
+  --gray:#5c6370;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--white);
+  color:var(--charcoal);
+  overflow-x:hidden;
+}
+
+img{
+  max-width:100%;
+}
+
+/* NAVBAR */
+
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:1000;
+  background:rgba(26,71,49,0.95);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+  backdrop-filter:blur(10px);
+}
+
+.nav-logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.5rem;
+  color:white;
+  font-weight:900;
+}
+
+.nav-logo span{
+  color:var(--gold);
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  font-size:0.9rem;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:var(--gold);
+}
+
+.nav-cta{
+  background:var(--gold);
+  color:var(--green-deep);
+  text-decoration:none;
+  padding:10px 24px;
+  border-radius:50px;
+  font-weight:700;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  background:
+  linear-gradient(rgba(26,71,49,0.85),rgba(26,71,49,0.8)),
+  url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1600&q=80');
+
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:120px 60px;
+  color:white;
+  position:relative;
+}
+
+.hero-badge{
+  background:rgba(255,255,255,0.1);
+  padding:10px 20px;
+  border-radius:50px;
+  display:inline-block;
+  margin-bottom:20px;
+  color:var(--gold);
+  font-size:0.8rem;
+  width:fit-content;
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:5rem;
+  line-height:1.1;
+  margin-bottom:25px;
+}
+
+.hero h1 em{
+  color:var(--gold);
+  font-style:normal;
+}
+
+.hero p{
+  max-width:650px;
+  font-size:1.1rem;
+  line-height:1.8;
+  margin-bottom:40px;
+}
+
+.hero-btns{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn-primary{
+  background:var(--gold);
+  color:var(--green-deep);
+  text-decoration:none;
+  padding:16px 36px;
+  border-radius:50px;
+  font-weight:700;
+}
+
+.btn-outline{
+  border:2px solid white;
+  color:white;
+  text-decoration:none;
+  padding:14px 34px;
+  border-radius:50px;
+}
+
+.hero-stats{
+  position:absolute;
+  right:60px;
+  bottom:100px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  padding:20px 30px;
+  margin-bottom:15px;
+  border-radius:16px;
+  text-align:center;
+}
+
+.stat-card strong{
+  display:block;
+  font-size:2rem;
+  color:var(--gold);
+}
+
+/* SECTION */
+
+section{
+  padding:90px 60px;
+}
+
+.section-label{
+  color:var(--green-bright);
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:0.75rem;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:3rem;
+  color:var(--green-deep);
+  margin-bottom:20px;
+}
+
+.section-sub{
+  color:var(--gray);
+  line-height:1.8;
+  max-width:650px;
+}
+
+/* ABOUT */
+
+#about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.about-img{
+  border-radius:20px;
+  height:500px;
+  object-fit:cover;
+  width:100%;
+}
+
+.about-badge{
+  position:absolute;
+  background:var(--green-deep);
+  color:white;
+  padding:20px;
+  border-radius:16px;
+  margin-top:-70px;
+  margin-left:20px;
+}
+
+.certs{
+  margin-top:30px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.cert-tag{
+  background:var(--green-light);
+  padding:8px 16px;
+  border-radius:50px;
+  font-size:0.8rem;
+}
+
+/* PROJECTS */
+
+#projects{
+  background:#f5faf7;
+}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+  margin-top:60px;
+}
+
+.project-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+  position:relative;
+}
+
+.project-card:hover{
+  transform:translateY(-10px);
+}
+
+.project-img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.project-body{
+  padding:25px;
+}
+
+.project-tag{
+  color:var(--green-bright);
+  font-size:0.75rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.project-body h3{
+  margin:12px 0;
+  color:var(--green-deep);
+  font-family:'Playfair Display',serif;
+}
+
+.project-body p{
+  color:var(--gray);
+  line-height:1.7;
+}
+
+.project-icon{
+  position:absolute;
+  margin-top:-30px;
+  right:20px;
+  background:white;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.5rem;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* IMPACT */
+
+#impact{
+  background:var(--green-deep);
+  color:white;
+}
+
+#impact .section-title{
+  color:white;
+}
+
+#impact .section-sub{
+  color:rgba(255,255,255,0.7);
+}
+
+.impact-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  margin-top:60px;
+}
+
+.impact-card{
+  background:rgba(255,255,255,0.08);
+  padding:35px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.impact-card .num{
+  font-size:3rem;
+  color:var(--gold);
+  font-family:'Playfair Display',serif;
+}
+
+.impact-quote{
+  margin-top:60px;
+  border-left:4px solid var(--gold);
+  padding-left:25px;
+}
+
+/* REACH */
+
+#reach{
+  background:var(--gold-light);
+}
+
+.reach-inner{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+}
+
+.states-list{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-top:30px;
+}
+
+.state-pill{
+  background:white;
+  padding:15px;
+  border-radius:12px;
+}
+
+.reach-visual{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+}
+
+.cause-item{
+  margin-bottom:20px;
+}
+
+.cause-bar-wrap{
+  background:#ddd;
+  height:10px;
+  border-radius:20px;
+  margin-top:8px;
+}
+
+.cause-bar{
+  height:10px;
+  background:var(--green-bright);
+  border-radius:20px;
+}
+
+/* CTA */
+
+#join{
+  text-align:center;
+}
+
+.cta-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  margin:50px 0;
+}
+
+.cta-card{
+  background:var(--green-light);
+  padding:30px;
+  border-radius:20px;
+}
+
+.cta-card .icon{
+  font-size:2rem;
+}
+
+.cta-big-btns{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn-green{
+  background:var(--green-deep);
+  color:white;
+  text-decoration:none;
+  padding:16px 36px;
+  border-radius:50px;
+}
+
+.btn-gold{
+  background:var(--gold);
+  color:var(--green-deep);
+  text-decoration:none;
+  padding:16px 36px;
+  border-radius:50px;
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--green-deep);
+  color:white;
+  padding:70px 60px 30px;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+  margin-bottom:40px;
+}
+
+.logo{
+  font-size:1.6rem;
+  font-family:'Playfair Display',serif;
+  font-weight:900;
+}
+
+.logo span{
+  color:var(--gold);
+}
+
+.social-links{
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+
+.social-link{
+  width:40px;
+  height:40px;
+  border:1px solid rgba(255,255,255,0.3);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  color:white;
+}
+
+footer h5{
+  margin-bottom:20px;
+}
+
+footer ul{
+  list-style:none;
+}
+
+footer ul li{
+  margin-bottom:10px;
+}
+
+footer ul a{
+  text-decoration:none;
+  color:rgba(255,255,255,0.8);
+}
+
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.2);
+  padding-top:20px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.hashtag{
+  color:var(--gold);
+}
+
+/* ANIMATION */
+
+.reveal{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 0.7s ease;
+}
+
+.reveal.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:16px 24px;
+}
+
+.nav-links{
+  display:none;
+}
+
+.hero{
+  padding:120px 24px;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+.hero-stats{
+  display:none;
+}
+
+section{
+  padding:70px 24px;
+}
+
+#about,
+.reach-inner{
+  grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<nav>
+
+<div class="nav-logo">
+In<span>Amigos</span> Foundation
+</div>
+
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#reach">Reach</a></li>
+<li><a href="#join">Join</a></li>
+</ul>
+
+<a href="#join" class="nav-cta">Donate</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<span class="hero-badge">
+🌱 Section 8 NGO · Est. 2020
+</span>
+
+<h1>
+Changing Lives,<br>
+<em>One Community</em><br>
+at a Time
+</h1>
+
+<p>
+InAmigos Foundation empowers communities through education,
+internships, women empowerment, food drives, environmental awareness,
+and social impact initiatives across India.
+</p>
+
+<div class="hero-btns">
+
+<a href="#join" class="btn-primary">
+Join the Movement
+</a>
+
+<a href="#projects" class="btn-outline">
+Our Projects
+</a>
+
+</div>
+
+<div class="hero-stats">
+
+<div class="stat-card">
+<strong>30K+</strong>
+<span>Interns Trained</span>
+</div>
+
+<div class="stat-card">
+<strong>5+</strong>
+<span>States Covered</span>
+</div>
+
+<div class="stat-card">
+<strong>100+</strong>
+<span>Campaigns</span>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="reveal">
+
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80"
+class="about-img">
+
+<div class="about-badge">
+<strong>2020</strong><br>
+Founded
+</div>
+
+</div>
+
+<div class="reveal">
+
+<p class="section-label">Who We Are</p>
+
+<h2 class="section-title">
+A Mission Rooted in Compassion
+</h2>
+
+<p class="section-sub">
+InAmigos Foundation is a non-profit organization committed to creating
+social impact through education, youth empowerment, awareness campaigns,
+internships, and community support initiatives.
+</p>
+
+<div class="certs">
+
+<span class="cert-tag">Section 8 NGO</span>
+<span class="cert-tag">CSR Registered</span>
+<span class="cert-tag">NITI Aayog</span>
+<span class="cert-tag">ISO Certified</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="reveal" style="text-align:center;">
+
+<p class="section-label">Our Work</p>
+
+<h2 class="section-title">
+Our Flagship Projects
+</h2>
+
+<p class="section-sub" style="margin:auto;">
+Creating meaningful change through impactful initiatives.
+</p>
+
+</div>
+
+<div class="projects-grid">
+
+<!-- FOOD DRIVE -->
+
+<div class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80"
+class="project-img">
+
+<div class="project-icon">🍱</div>
+
+<div class="project-body">
+
+<span class="project-tag">Community</span>
+
+<h3>Food & Clothing Drives</h3>
+
+<p>
+Supporting underprivileged communities by distributing
+food, clothes, blankets, and essential supplies
+to families and homeless individuals.
+</p>
+
+</div>
+</div>
+
+<!-- EDUCATION -->
+
+<div class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"
+class="project-img">
+
+<div class="project-icon">📚</div>
+
+<div class="project-body">
+
+<span class="project-tag">Education</span>
+
+<h3>Skill Development</h3>
+
+<p>
+Providing internships, workshops, mentorship,
+and technical learning opportunities.
+</p>
+
+</div>
+</div>
+
+<!-- WOMEN -->
+
+<div class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80"
+class="project-img">
+
+<div class="project-icon">👩</div>
+
+<div class="project-body">
+
+<span class="project-tag">Empowerment</span>
+
+<h3>Women Support</h3>
+
+<p>
+Empowering women through awareness programs,
+education, and leadership initiatives.
+</p>
+
+</div>
+</div>
+
+<!-- ENVIRONMENT -->
+
+<div class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600&q=80"
+class="project-img">
+
+<div class="project-icon">🌱</div>
+
+<div class="project-body">
+
+<span class="project-tag">Environment</span>
+
+<h3>Green Campaigns</h3>
+
+<p>
+Organizing plantation drives and environmental
+awareness initiatives.
+</p>
+
+</div>
+</div>
+
+<!-- INTERNSHIPS -->
+
+<div class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80"
+class="project-img">
+
+<div class="project-icon">💻</div>
+
+<div class="project-body">
+
+<span class="project-tag">Internships</span>
+
+<h3>Career Opportunities</h3>
+
+<p>
+Helping students gain practical experience
+through real-world projects.
+</p>
+
+</div>
+</div>
+
+<!-- ANIMAL WELFARE FIXED -->
+
+<div class="project-card reveal">
+
+<img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80"
+class="project-img">
+
+<div class="project-icon">🐾</div>
+
+<div class="project-body">
+
+<span class="project-tag">Animal Welfare</span>
+
+<h3>Care for Animals</h3>
+
+<p>
+Promoting kindness and support for stray and rescued animals
+through food drives, shelter support, and awareness campaigns.
+</p>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- IMPACT -->
+
+<section id="impact">
+
+<div class="reveal">
+
+<p class="section-label">Impact</p>
+
+<h2 class="section-title">
+Creating Positive Change
+</h2>
+
+<p class="section-sub">
+Thousands of lives impacted through awareness,
+education, and social initiatives.
+</p>
+
+</div>
+
+<div class="impact-grid">
+
+<div class="impact-card reveal">
+<div class="num">30K+</div>
+<div>Students Engaged</div>
+</div>
+
+<div class="impact-card reveal">
+<div class="num">100+</div>
+<div>Campaigns</div>
+</div>
+
+<div class="impact-card reveal">
+<div class="num">5+</div>
+<div>States Covered</div>
+</div>
+
+<div class="impact-card reveal">
+<div class="num">50+</div>
+<div>Community Projects</div>
+</div>
+
+</div>
+
+<div class="impact-quote reveal">
+
+<blockquote>
+“Small acts of kindness create big changes in society.”
+</blockquote>
+
+</div>
+
+</section>
+
+<!-- REACH -->
+
+<section id="reach">
+
+<div class="reach-inner">
+
+<div class="reveal">
+
+<p class="section-label">Our Reach</p>
+
+<h2 class="section-title">
+Growing Across India
+</h2>
+
+<p class="section-sub">
+Collaborating with volunteers, students,
+and communities in multiple states.
+</p>
+
+<div class="states-list">
+
+<div class="state-pill">📍 Telangana</div>
+<div class="state-pill">📍 Andhra Pradesh</div>
+<div class="state-pill">📍 Chhattisgarh</div>
+<div class="state-pill">📍 Karnataka</div>
+<div class="state-pill">📍 Maharashtra</div>
+<div class="state-pill">📍 Odisha</div>
+
+</div>
+
+</div>
+
+<div class="reach-visual reveal">
+
+<h3>Major Focus Areas</h3>
+
+<div class="cause-item">
+Education
+<div class="cause-bar-wrap">
+<div class="cause-bar" style="width:90%;"></div>
+</div>
+</div>
+
+<div class="cause-item">
+Women Empowerment
+<div class="cause-bar-wrap">
+<div class="cause-bar" style="width:80%;"></div>
+</div>
+</div>
+
+<div class="cause-item">
+Environment
+<div class="cause-bar-wrap">
+<div class="cause-bar" style="width:75%;"></div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- JOIN -->
+
+<section id="join">
+
+<div class="reveal">
+
+<p class="section-label">Get Involved</p>
+
+<h2 class="section-title">
+Together We Rise
+</h2>
+
+<p class="section-sub" style="margin:auto;">
+Become part of our mission and help create
+a brighter future for communities.
+</p>
+
+</div>
+
+<div class="cta-cards">
+
+<div class="cta-card reveal">
+<div class="icon">🙌</div>
+<h3>Volunteer</h3>
+<p>Participate in social impact initiatives.</p>
+</div>
+
+<div class="cta-card reveal">
+<div class="icon">💡</div>
+<h3>Internships</h3>
+<p>Gain practical experience through projects.</p>
+</div>
+
+<div class="cta-card reveal">
+<div class="icon">❤️</div>
+<h3>Support Us</h3>
+<p>Contribute to meaningful community work.</p>
+</div>
+
+</div>
+
+<div class="cta-big-btns">
+
+<a href="https://inamigosfoundation.org.in"
+class="btn-green">
+Visit Website
+</a>
+
+<a href="https://www.instagram.com/inamigosfoundation/"
+class="btn-gold">
+Follow Instagram
+</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<div class="logo">
+In<span>Amigos</span>
+</div>
+
+<p style="margin-top:20px;">
+Empowering communities through education,
+innovation, and social impact.
+</p>
+
+<div class="social-links">
+
+<a href="https://www.instagram.com/inamigosfoundation/"
+class="social-link">IG</a>
+
+<a href="https://www.linkedin.com/company/inamigosfoundation/"
+class="social-link">IN</a>
+
+<a href="https://inamigosfoundation.org.in"
+class="social-link">WEB</a>
+
+</div>
+
+</div>
+
+<div>
+
+<h5>Quick Links</h5>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#join">Join Us</a></li>
+</ul>
+
+</div>
+
+<div>
+
+<h5>Projects</h5>
+
+<ul>
+<li><a href="#">Education</a></li>
+<li><a href="#">Environment</a></li>
+<li><a href="#">Women Support</a></li>
+<li><a href="#">Internships</a></li>
+</ul>
+
+</div>
+
+<div>
+
+<h5>Contact</h5>
+
+<p>hr@inamigosfoundation.org.in</p>
+<p>Bilaspur, India</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 InAmigos Foundation
+</p>
+
+<div>
+<span class="hashtag">#InAmigos</span>
+<span class="hashtag">#SocialImpact</span>
+</div>
+
+</div>
+
+</footer>
+
+<script>
+
+const reveals=document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll",()=>{
+
+reveals.forEach((element)=>{
+
+const windowHeight=window.innerHeight;
+const revealTop=element.getBoundingClientRect().top;
+const revealPoint=100;
+
+if(revealTop < windowHeight - revealPoint){
+element.classList.add("visible");
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
